@@ -1,6 +1,5 @@
 # typescript-starter
 
-[![codecov](https://codecov.io/gh/iwharris/typescript-starter/branch/master/graph/badge.svg)](https://codecov.io/gh/iwharris/typescript-starter)
 [![Build](https://github.com/iwharris/typescript-starter/actions/workflows/ci.yaml/badge.svg)](https://github.com/iwharris/typescript-starter/actions/workflows/ci.yaml)
 
 Boilerplate repo for personal Typescript projects
@@ -12,7 +11,6 @@ Boilerplate repo for personal Typescript projects
 | [Jest](https://jestjs.io/)                                     | Test Framework         | Using [ts-jest](https://github.com/kulshekhar/ts-jest) for JIT compilation |
 | [Prettier](https://prettier.io/)/[ESLint](https://eslint.org/) | Code style & linting   |
 | [GitHub Actions](https://github.com/features/actions)          | Continuous Integration |
-| [Codecov](https://codecov.io/)                                 | Code coverage tracking |
 
 ## Usage
 
