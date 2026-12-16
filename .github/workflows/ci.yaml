@@ -24,10 +24,10 @@ jobs:
     steps:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       
       - name: Set up nodejs
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 'lts/*'
           cache: 'npm'
@@ -40,14 +40,3 @@ jobs:
 
       - name: Run unit tests with coverage
         run: npm run test:coverage
-
-      # Generate a coverage report on the PR
-      - uses: codecov/codecov-action@v2
-        # with:
-          # token: ${{ secrets.CODECOV_TOKEN }} # not required for public repos
-          # files: ./coverage1.xml,./coverage2.xml # optional
-          # flags: unittests # optional
-          # name: codecov-umbrella # optional
-          # fail_ci_if_error: true # optional (default = false)
-          # verbose: true # optional (default = false)
-
