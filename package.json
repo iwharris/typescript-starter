@@ -5,6 +5,7 @@
     "main": "dist/index.js",
     "scripts": {
         "compile": "tsc",
+        "lint": "eslint .",
         "prettier": "prettier --check {src,test}/**/*.[jt]s",
         "prettier:fix": "prettier --write {src,test}/**/*.[jt]s",
         "test": "jest",
@@ -27,22 +28,18 @@
     },
     "homepage": "https://github.com/iwharris/typescript-starter#readme",
     "devDependencies": {
-        "@iwharris/eslint-config": "^1.1.0",
-        "@iwharris/prettier-config": "latest",
+        "@iwharris/eslint-config": "^2.0.1",
+        "@iwharris/prettier-config": "^0.1.2",
         "@types/jest": "^30.0.0",
-        "eslint": "^7.32.0",
-        "eslint-plugin-prettier": "^4.2.5",
+        "eslint": "^10.0.0",
         "jest": "^30.5.2",
-        "prettier": "^2.3.2",
+        "prettier": "^3.0.0",
         "ts-jest": "^29.4.15",
         "typescript": "^5.9.3"
     },
     "overrides": {
         "@jest/reporters": {
             "glob": "^14.0.6"
-        },
-        "file-entry-cache": {
-            "flat-cache": "^4.0.1"
         },
         "jest-config": {
             "glob": "^14.0.6"
