@@ -32,6 +32,9 @@ npm run prettier
 
 # Automatically fix style issues
 npm run prettier:fix
+
+# Run ESLint (flat config in eslint.config.mjs)
+npm run lint
 ```
 
 ### Test
