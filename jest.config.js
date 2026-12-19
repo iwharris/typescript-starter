@@ -5,6 +5,7 @@ module.exports = {
             {
                 tsconfig: {
                     importHelpers: true,
+                    types: ['jest'],
                 },
             },
         ],
